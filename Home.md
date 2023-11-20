@@ -1,5 +1,5 @@
 Welcome to the en.dash wiki!
 
-# [Roles](roles)
+**[Roles](roles)**
 
-# [Configuration options and interfaces](configuration-options-and-interfaces)
+**[Configuration options and interfaces](configuration-options-and-interfaces)**
