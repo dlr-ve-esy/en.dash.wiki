@@ -10,6 +10,6 @@ uses an en.dash fork to create with custom code a new dashboard instance. Define
 
 provides data for a dashboard instance in the required specification and changes if needed configuration files to adapt the look and feel of plots.
 
-# user
+# dashboard user
 
 opens a dashboard in the browser and uses it to explore data interactively
